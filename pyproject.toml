@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "audiofp"
+version = "0.1.0"
+description = "Two audio fingerprinting systems (Wang constellation hashing and Philips bit patterns) from scratch, compared on damaged recordings"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["numpy>=1.22", "scipy>=1.8"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+plots = ["matplotlib>=3.5"]
+
+[tool.setuptools]
+packages = ["audiofp"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
